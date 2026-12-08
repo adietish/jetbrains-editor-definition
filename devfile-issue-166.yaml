@@ -92,7 +92,7 @@ components:
     volume: {}
   - name: editor-injector
     container:
-      image: quay.io/che-incubator-pull-requests/che-idea-dev-server:pr-167
+      image: quay.io/che-incubator-pull-requests/che-idea-dev-server:pr-166
       command: ['/entrypoint-init-container.sh', 'idea', 'che-incubator/che-idea-server/next']
       volumeMounts:
         - name: idea-server
